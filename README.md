@@ -1,4 +1,4 @@
-#The emotion Recognition Project
+#The emotion Recognition Project.
 
 Final project for the Building AI course
 Summary
