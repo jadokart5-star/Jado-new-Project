@@ -1,7 +1,7 @@
 #The emotion Recognition Project.
 
 Final project for the Building AI course
-Summary
+Summary.
 
 This project aims to develop an AI-powered chatbot for mental health support. The chatbot will provide users with a safe and confidential environment to discuss their mental health concerns, offer guidance and resources, and recommend professional help if necessary.
 Background
